@@ -300,6 +300,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0128-longest-consecutive-sequence) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1971-find-if-path-exists-in-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2076-process-restricted-friend-requests) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -671,4 +672,5 @@
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1971-find-if-path-exists-in-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
