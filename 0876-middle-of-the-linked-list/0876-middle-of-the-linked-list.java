@@ -10,21 +10,21 @@
  */
 class Solution {
     public ListNode middleNode(ListNode head) {
-       int size=0;
-       ListNode temp=head;
-       while(temp!=null)
-       {
-        temp=temp.next;
-        size++;
-       } 
-       int i=1;
-       int middleIndex=(size/2)+1;
-       while(i<middleIndex)
-       {
-        head=head.next;
-        i++;
-       }
-    return head;
+        int size=0;
+        ListNode temp=head;
+        while(temp!=null)
+        {
+            size++;
+            temp=temp.next;
+        }
+        int i=1;
+        ListNode dummy=head;
+        while(i<=size/2)
+        {
+            dummy=dummy.next;
+            i++;
+        }
+        head=dummy;
+        return head;
     }
-
 }
