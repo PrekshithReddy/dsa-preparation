@@ -14,17 +14,17 @@ class Solution {
         ListNode temp=head;
         while(temp!=null)
         {
-            temp=temp.next;
             size++;
-        }      
+            temp=temp.next;
+        }
         if(size==n)
         {
             head=head.next;
             return head;
-        } 
-        ListNode prev=head;
+        }
         int i=1;
         int indexFromLast=size-n;
+        ListNode prev=head;
         while(i<indexFromLast)
         {
             prev=prev.next;
