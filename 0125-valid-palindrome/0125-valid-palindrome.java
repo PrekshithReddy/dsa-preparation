@@ -13,6 +13,7 @@ class Solution {
             if(!Character.isLetterOrDigit(first))
             {
                 start++;
+
             }
             else if(!Character.isLetterOrDigit(last))
             {
@@ -23,9 +24,10 @@ class Solution {
                 {
                     return false;
                 }
-            start++;
-            end--;
+                start++;
+                end--;
             }
+            
         }
         return true;
     }
