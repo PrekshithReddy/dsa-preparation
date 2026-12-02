@@ -3,18 +3,17 @@ class Solution {
         if(s.length()!=t.length())
         {
             return false;
-        }   
-        char[] arr1=s.toCharArray();
-        char[] arr2=t.toCharArray();
-        Arrays.sort(arr1);
-        Arrays.sort(arr2);
-        for(int i=0;i<arr1.length;i++)
+        }
+        char[] a=s.toCharArray();
+        char[] b=t.toCharArray();
+        Arrays.sort(a);
+        Arrays.sort(b);
+        for(int i=0;i<a.length;i++)
         {
-            if(arr1[i]!=arr2[i])
+            if(a[i]!=b[i])
             {
                 return false;
             }
-            
         }
         return true;
     }
