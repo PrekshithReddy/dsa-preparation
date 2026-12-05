@@ -34,6 +34,7 @@
 | [0136-single-number](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0164-maximum-gap](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -323,6 +324,7 @@
 | [0118-pascals-triangle](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0338-counting-bits) |
 | [0486-predict-the-winner](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0877-stone-game) |
