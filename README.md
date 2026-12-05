@@ -54,6 +54,7 @@
 | [0463-island-perimeter](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0486-predict-the-winner) |
+| [0493-reverse-pairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0622-design-circular-queue) |
@@ -117,6 +118,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0347-top-k-frequent-elements) |
+| [0493-reverse-pairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
@@ -400,6 +402,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0349-intersection-of-two-arrays) |
+| [0493-reverse-pairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1004-max-consecutive-ones-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -602,10 +605,12 @@
 ## Segment Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0493-reverse-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Ordered Set
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0493-reverse-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Sliding Window
 |  |
@@ -672,6 +677,7 @@
 ## Merge Sort
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
@@ -705,4 +711,12 @@
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0229-majority-element-ii) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
