@@ -524,6 +524,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0226-invert-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0701-insert-into-a-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -540,6 +541,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0226-invert-binary-tree) |
 | [0463-island-perimeter](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0463-island-perimeter) |
+| [0543-diameter-of-binary-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0543-diameter-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
@@ -561,6 +563,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0226-invert-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0701-insert-into-a-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -747,4 +750,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2097-valid-arrangement-of-pairs) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
