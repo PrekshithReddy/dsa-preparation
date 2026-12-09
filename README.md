@@ -92,6 +92,7 @@
 | [2213-longest-substring-of-one-repeating-character](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2404-most-frequent-even-element](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2404-most-frequent-even-element) |
 | [2784-check-if-array-is-good](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2784-check-if-array-is-good) |
@@ -235,6 +236,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2301-match-substring-after-replacement](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2301-match-substring-after-replacement) |
 | [2404-most-frequent-even-element](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2404-most-frequent-even-element) |
 | [2784-check-if-array-is-good](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2784-check-if-array-is-good) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -271,6 +273,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2301-match-substring-after-replacement](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -763,4 +766,8 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0543-diameter-of-binary-tree) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
