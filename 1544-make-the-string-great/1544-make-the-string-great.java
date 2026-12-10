@@ -1,26 +1,25 @@
 class Solution {
     public String makeGood(String s) {
+        Stack<Character> st=new Stack<>();
 
-        Stack<Character> stack = new Stack<>();
+        for(char c:s.toCharArray())
+        {
+            if(!st.isEmpty()&&
+                Math.abs(st.peek()-c)==32)
+                {
+                    st.pop();
+                }
+                else{
+                    st.push(c);
+                }
+        }
+        StringBuilder ans=new StringBuilder();
 
-        for (char c : s.toCharArray()) {
-
-            if (!stack.isEmpty() &&
-                Math.abs(stack.peek() - c) == 32) {
-
-                stack.pop();
-
-            } else {
-                stack.push(c);
-            }
+        while(!st.isEmpty())
+        {
+            ans.append(st.pop());
         }
 
-        StringBuilder ans = new StringBuilder();
-
-        for (char c : stack) {
-            ans.append(c);
-        }
-
-        return ans.toString();
+        return ans.reverse().toString();
     }
 }
