@@ -1,9 +1,10 @@
 class Solution {
     public int[] replaceElements(int[] arr) {
-        for(int i=0;i<arr.length;i++)
+        int n=arr.length;
+        for(int i=0;i<n;i++)
         {
             int maxRight=0;
-            for(int j=i+1;j<arr.length;j++)
+            for(int j=i+1;j<n;j++)
             {
                 maxRight=Math.max(maxRight,arr[j]);
             }
