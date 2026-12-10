@@ -7,8 +7,9 @@ class Solution {
             int temp=nums[i];
             while(temp!=0)
             {
-                temp=temp/10;
+                int digit=temp%10;
                 digitCount++;
+                temp=temp/10;
             }
             if(digitCount%2==0)
             {
