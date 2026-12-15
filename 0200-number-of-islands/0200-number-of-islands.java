@@ -1,32 +1,32 @@
 class Solution {
     public int numIslands(char[][] grid) {
-      int m=grid.length,n=grid[0].length;
-      boolean[][] visited=new boolean[m][n];
-      int count=0;
-            for(int i=0;i<m;i++)
-            {
-                for(int j=0;j<n;j++)
-                {
-                    if(grid[i][j]=='1'&& !visited[i][j])
-                    {
-                        count++;
-                        dfs(grid,i,j,visited);
-                    }
-                }
-            }
-            return count;
-    }
-    public void dfs(char[][] grid,int i,int j,boolean[][] visited)
+    int count=0;
+    for(int i=0;i<grid.length;i++)
     {
-        if(i<0 || j<0 || i>=grid.length ||  j>=grid[0].length || grid[i][j]=='0'|| visited[i][j])
+        for(int j=0;j<grid[0].length;j++)
+        {
+            if(grid[i][j]=='1')
+            {
+                dfs(grid,i,j);
+                count++;
+            }
+        }
+    }
+    return count;
+ 
+    }
+
+    void dfs(char[][] g,int r,int c)
+    {
+        if(r<0 || c<0 || r>=g.length || c>= g[0].length|| g[r][c]=='0')
         {
             return ;
         }
-        visited[i][j]=true;
+        g[r][c]='0';
 
-        dfs(grid,i+1,j,visited);
-        dfs(grid,i-1,j,visited);
-        dfs(grid,i,j+1,visited);
-        dfs(grid,i,j-1,visited);
+        dfs(g,r+1,c);
+        dfs(g,r-1,c);
+        dfs(g,r,c+1);
+        dfs(g,r,c-1);
     }
 }
