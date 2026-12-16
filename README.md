@@ -342,6 +342,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0119-pascals-triangle-ii) |
@@ -438,6 +439,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0231-power-of-two) |
@@ -798,4 +800,8 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0785-is-graph-bipartite) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
