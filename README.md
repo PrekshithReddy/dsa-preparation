@@ -584,6 +584,7 @@
 | [0684-redundant-connection](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0785-is-graph-bipartite) |
+| [0841-keys-and-rooms](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0841-keys-and-rooms) |
 | [1202-smallest-string-with-swaps](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
@@ -638,6 +639,7 @@
 | [0684-redundant-connection](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0785-is-graph-bipartite) |
+| [0841-keys-and-rooms](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0841-keys-and-rooms) |
 | [1202-smallest-string-with-swaps](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
@@ -773,6 +775,7 @@
 | [0547-number-of-provinces](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0785-is-graph-bipartite) |
+| [0841-keys-and-rooms](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0997-find-the-town-judge) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1791-find-center-of-star-graph) |
