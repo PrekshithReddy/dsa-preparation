@@ -73,6 +73,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0997-find-the-town-judge](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1004-max-consecutive-ones-iii) |
+| [1020-number-of-enclaves](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -343,6 +344,7 @@
 | [0547-number-of-provinces](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0785-is-graph-bipartite) |
+| [1020-number-of-enclaves](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1971-find-if-path-exists-in-graph) |
@@ -422,6 +424,7 @@
 | [0463-island-perimeter](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0835-image-overlap) |
+| [1020-number-of-enclaves](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
 | [1572-matrix-diagonal-sum](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1572-matrix-diagonal-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -589,6 +592,7 @@
 | [0733-flood-fill](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0841-keys-and-rooms) |
+| [1020-number-of-enclaves](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
@@ -645,6 +649,7 @@
 | [0733-flood-fill](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0841-keys-and-rooms) |
+| [1020-number-of-enclaves](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
