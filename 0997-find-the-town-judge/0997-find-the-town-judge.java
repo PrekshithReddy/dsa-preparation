@@ -1,21 +1,23 @@
 class Solution {
     public int findJudge(int n, int[][] trust) {
+       int[] outdegree=new int[n+1];
         int[] indegree=new int[n+1];
-        int[] outdegree=new int[n+1];
 
-        for(int[] t:trust)
+        for(int[] a:trust)
         {
-            int a=t[0];
-            int b=t[1];
-            outdegree[a]++;
-            indegree[b]++;
+            int b=a[0];
+            int c=a[1];
+
+            outdegree[b]++;
+            indegree[c]++;
         }
+
         for(int i=1;i<=n;i++)
         {
-            if(indegree[i]==n-1&&outdegree[i]==0)
-            {
-                return i;
-            }
+          if(indegree[i]==n-1&&outdegree[i]==0)
+          {
+            return i;
+          }  
         }
         return -1;
     }
