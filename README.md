@@ -76,6 +76,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1202-smallest-string-with-swaps) |
+| [1254-number-of-closed-islands](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -348,6 +349,7 @@
 | [0785-is-graph-bipartite](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1202-smallest-string-with-swaps) |
+| [1254-number-of-closed-islands](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2076-process-restricted-friend-requests) |
@@ -428,6 +430,7 @@
 | [0733-flood-fill](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/PrekshithReddy/dsa-preparation/tree/master/0835-image-overlap) |
 | [1020-number-of-enclaves](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
 | [1572-matrix-diagonal-sum](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1572-matrix-diagonal-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -599,6 +602,7 @@
 | [1020-number-of-enclaves](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1254-number-of-closed-islands](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/PrekshithReddy/dsa-preparation/tree/master/2097-valid-arrangement-of-pairs) |
@@ -657,6 +661,7 @@
 | [1020-number-of-enclaves](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1254-number-of-closed-islands](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/PrekshithReddy/dsa-preparation/tree/master/1971-find-if-path-exists-in-graph) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/PrekshithReddy/dsa-preparation/tree/master/3568-minimum-moves-to-clean-the-classroom) |
